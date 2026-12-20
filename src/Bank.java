@@ -28,7 +28,7 @@ public class Bank {
         synchronized (a) {
             a.setBal(a.getBal() + amt);
             log.add("DEP id=" + id + " amt=" + amt);
-
+            okCnt.incrementAndGet();
         }
     }
 
